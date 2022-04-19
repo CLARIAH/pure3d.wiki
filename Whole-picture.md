@@ -6,7 +6,7 @@ Current status: we have per-user sandboxes, with per-sandbox Voyager and NextClo
 This is way removed from the final infrastructure, where a data backend manages all data for all users,
 and where users can select 3D datasets and annotation sets and view them in a supported 3D viewer of choice.
 
-![wp1](/images/wholepicture2022-04-12.png)
+![wp1](images/wholepicture2022-04-12.png)
 
 ### Explanation
 
