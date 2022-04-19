@@ -1,1 +1,1 @@
-![logo](images/pure3d.png)
+![logo](images/pure3d-small.png)
